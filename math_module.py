@@ -1,20 +1,11 @@
-name = "Madhu"
-age = 17
-height = 5.4
-grade = 'A'
+# Program to illustrate math module
+import math
 
-print("Name:", name, type(name))
-print("Age:", age, type(age))
-print("Height:", height, type(height))
-print("Grade:", grade, type(grade))
+print("Value of PI:", math.pi)
 
-ch = input("Enter a character: ")
+num = 25
+print("Square root of", num, ":", math.sqrt(num))
 
-if ch.isupper():
-    print("Uppercase letter")
-elif ch.islower():
-    print("Lowercase letter")
-elif ch.isdigit():
-    print("Digit")
-else:
-    print("Special character")
+angle = 30
+print("Cosine of", angle, "degrees:", math.cos(math.radians(angle)))
+print("Sine of", angle, "degrees:", math.sin(math.radians(angle)))
